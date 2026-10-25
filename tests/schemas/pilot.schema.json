@@ -1,6 +1,10 @@
 {
   "properties": {
+    "uid": { "type": "string" },
+    "id": { "type": "integer", "minimum": 0 },
+    "restricted": { "type": "integer", "minimum": 0 },
     "name": { "type": "string" },
+    "stats": { "type": "array", "items": { "type": "object" } },
     "caption": { "type": "string" },
     "initiative": { "type": "integer", "minimum": 0, "maximum": 8 },
     "engagement": { "type": "integer", "minimum": 0, "maximum": 1 },
@@ -10,6 +14,7 @@
     "xws": { "type": "string", "pattern": "^[a-z0-9-]+$" },
     "ability": { "type": "string" },
     "text": { "type": "string" },
+    "subtitle": { "type": "string" },
     "standardLoadout": {
       "type": "array",
       "items": {
@@ -70,6 +75,7 @@
           "Modification",
           "Sensor",
           "Tactical Relay",
+          "Payload",
           "Talent",
           "Team",
           "Tech",
@@ -248,7 +254,7 @@
     }
   },
   "required": ["name", "standard", "extended", "epic"],
-  "oneOf": [
+  "anyOf": [
     {"required": ["slots"]},
     {"required": ["standardLoadout"]}
   ],
