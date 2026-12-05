@@ -496,6 +496,14 @@
               "difficulty": "White",
               "linked": { "type": "Calculate", "difficulty": "Red" }
             }
+          },
+          {
+            "type": "maneuver",
+            "value": {
+              "speeds": [3],
+              "bearings": ["B", "F", "N"]
+            },
+            "amount": -1
           }
         ],
         "artwork": "https://infinitearenas.com/xw2/images/artwork/upgrades/maneuverassistmgk300.png",
@@ -581,6 +589,24 @@
         "title": "TIE Defender Elite",
         "type": "Configuration",
         "slots": ["Configuration"],
+        "grants": [
+          {
+            "type": "maneuver",
+            "value": {
+              "speeds": [1,2,3],
+              "bearings": ["T", "Y"]
+            },
+            "amount": -1
+          },
+          {
+            "type": "maneuver",
+            "value": {
+              "speeds": [2,4],
+              "bearings": ["K"]
+            },
+            "amount": 1
+          }
+        ],
         "artwork": "https://infinitearenas.com/xw2/images/artwork/upgrades/tiedefenderelite.png",
         "image": "https://infinitearenas.com/xw2/images/upgrades/tiedefenderelite.png"
       }

@@ -927,6 +927,16 @@
         "type": "Crew",
         "ability": "Decrease the difficulty of your bank maneuvers ([Bank Left] and [Bank Right]).",
         "slots": ["Crew"],
+        "grants": [
+          {
+            "type": "maneuver",
+            "value": {
+              "speeds": [1,2,3],
+              "bearings": ["B","N"]
+            },
+            "amount": -1
+          }
+        ],
         "image": "https://infinitearenas.com/xw2/images/upgrades/niennunb.png",
         "artwork": "https://infinitearenas.com/xw2/images/artwork/upgrades/niennunb.png"
       }
